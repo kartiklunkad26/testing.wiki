@@ -1,10 +1,10 @@
 # Introduction
 
-These instructions describe how to build a BOSH stemcell based on Windows Server version 1709 (Server Core)/Windows Server Version 1803. We do not support Windows Server 2016. 
+These instructions describe how to build a BOSH stemcell based on Windows Server version 1709 (Server Core) or Windows Server version 1803. We do not support Windows Server 2016. 
 
-> Note that Windows Server 1709 & Windows Server 1803 are variants of Windows Server 2016. [This](https://docs.microsoft.com/en-us/windows-server/get-started/get-started-with-1709) and [this](https://docs.microsoft.com/en-us/windows-server/get-started/whats-new-in-windows-server-1803) page should help you know more about the differences of Windows Server 1709 and Windows Server 1803 with Windows Server 2016.   
+> Note that Windows Server version 1709 & Windows Server version 1803 are variants of Windows Server 2016. [This](https://docs.microsoft.com/en-us/windows-server/get-started/get-started-with-1709) and [this](https://docs.microsoft.com/en-us/windows-server/get-started/whats-new-in-windows-server-1803) page should help you know more about the differences between them. 
 
-Often in this guide you will see options referring to Windows Server 2016. This is typically because some of the software in this guide doesn't yet make a distinction, so for the purposes of this guide, 1709/1803 can use settings labeled 2016.
+Often in this guide you will see options referring to Windows 2016. This is typically because some of the software in this guide doesn't yet make a distinction, so for the purposes of this guide, 1709/1803 can use settings labeled 2016.
 
 In order to create a vSphere stemcell by hand, you must first begin with an ISO or other VM image.
 This document describes using VMware Workstation, VMware Fusion, and vCenter to install the BOSH
